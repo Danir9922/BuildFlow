@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "buildflow",
+  "version": "1.0.0",
+  "name": "BuildFlow",
+  "description": "Client-side building QoL for Fabric 26.2: smart refill, quick restock, palette cycling, configurable HUD, in-game settings, supply ETA, and live build stats.",
+  "authors": [
+    "DanirGame"
+  ],
+  "license": "MIT",
+  "icon": "assets/buildflow/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.danirgame.buildflow.BuildFlowClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

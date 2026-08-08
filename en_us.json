@@ -1,0 +1,10 @@
+{
+  "key.category.buildflow.buildflow": "BuildFlow",
+  "key.buildflow.toggle_refill": "Toggle Auto-Refill",
+  "key.buildflow.toggle_hud": "Toggle HUD",
+  "key.buildflow.toggle_palette": "Toggle Recent Palette",
+  "key.buildflow.quick_restock": "Quick Restock",
+  "key.buildflow.cycle_palette": "Cycle Smart Palette",
+  "key.buildflow.pin_material": "Pin / Unpin Material",
+  "key.buildflow.settings": "Open BuildFlow Settings"
+}

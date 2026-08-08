@@ -1,0 +1,10 @@
+{
+  "key.category.buildflow.buildflow": "BuildFlow",
+  "key.buildflow.toggle_refill": "Вкл/выкл автопополнение",
+  "key.buildflow.toggle_hud": "Вкл/выкл HUD",
+  "key.buildflow.toggle_palette": "Вкл/выкл палитру",
+  "key.buildflow.quick_restock": "Быстро пополнить стак",
+  "key.buildflow.cycle_palette": "Следующий материал палитры",
+  "key.buildflow.pin_material": "Закрепить материал",
+  "key.buildflow.settings": "Открыть настройки BuildFlow"
+}
